@@ -345,7 +345,7 @@ async def get_chat_engine(
         verbose=settings.LOG_LEVEL == "DEBUG",
         context=SYSTEM_MESSAGE.format(doc_titles=doc_titles, curr_date=curr_date),
         callback_manager=callback_manager,
-        max_iterations=6,
+        max_iterations=15,
     )
 
     return chat_engine
